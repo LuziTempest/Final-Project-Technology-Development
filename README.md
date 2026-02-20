@@ -47,8 +47,7 @@ Example:
 
 - Persegi
 
-<img src="./img/mission-ex.png" alt="Persegi">
-
+<img width="625" height="593" alt="mission-ex" src="https://github.com/user-attachments/assets/17feeaf2-4eb5-4471-b834-36c3f56260c4" />
 
 ## 5. UI Friendly
 Dalam membuat ui dapat menggunakan framework atau html,css, js biasa
