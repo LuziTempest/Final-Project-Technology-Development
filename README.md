@@ -5,6 +5,7 @@
 - FP dikumpulkan di github classroom sebelum tanggal 27 Februari 2026, 23:59 WIB
 - Diperbolehkan menggunakan AI asal harus bijak dan dapat dipertanggungjawabkan
 - Demo FP akan dilaksanakan secara **offline** pada hari yang ditentukan
+- Diperbolehkan menambah fitur-fitur diluar ketentuan FP GCS (Nilai tambah)
   
 # Web-Based Ground Control Station (GCS)
 
